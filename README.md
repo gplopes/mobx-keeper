@@ -1,5 +1,4 @@
-![mobx-keeper](https://image.ibb.co/fL1zew/KEEPER_logo.png)
-
+#### No longer maintained. For MobX 6 use mobx-persist-store.
 
 # mobx keeper
 
